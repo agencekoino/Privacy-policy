@@ -1,0 +1,18 @@
+Politique de confidentialité — Koino SEO
+Dernière mise à jour : février 2025
+Aucune collecte de données
+L'extension Koino SEO ne collecte, ne stocke, ne transmet et ne vend aucune donnée personnelle ou de navigation.
+Fonctionnement local
+Toutes les analyses sont effectuées localement dans votre navigateur. Les données extraites des pages web (balises meta, images, structure HTML) sont uniquement affichées dans le popup de l'extension et ne quittent jamais votre appareil.
+Requêtes API Shopify
+Sur les boutiques Shopify, l'extension peut interroger l'API publique de la boutique visitée (ex : /products/count.json). Ces requêtes sont identiques à celles qu'un visiteur ordinaire effectuerait. Aucun identifiant utilisateur n'est transmis.
+Permissions utilisées
+
+activeTab : lecture du DOM de l'onglet actif uniquement, à la demande de l'utilisateur
+scripting : injection d'un script de lecture dans la page active
+host_permissions : requêtes vers l'API publique Shopify
+
+Contact
+Pour toute question : support@agence-koino.com
+
+
